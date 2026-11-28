@@ -1,0 +1,1123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XCL2 下载 作者 勛仔 Xpanse Catalog Launcher 2</title>
+<meta name="author" content="勛仔">
+<meta name="description" content="XCL2 2.0.2 下载页 公开版与 Win7 32 位版 来自同一份源码 作者 勛仔">
+<link rel="canonical" href="https://xcl2launcher.github.io/">
+<meta property="og:title" content="XCL2 下载 作者 勛仔 Xpanse Catalog Launcher 2">
+<meta property="og:description" content="公开版与 Win7 32 位版 来自同一份 2.0.2 源码 作者 勛仔">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xcl2launcher.github.io/">
+<meta property="og:image" content="https://xcl2launcher.github.io/assets/cover.png">
+<meta name="theme-color" content="#F4EFE3">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;800;900&family=Noto+Serif+SC:wght@600;700;900&display=swap">
+<style>
+/* ============================================================
+   XCL2 / DOWNLOAD
+   paper · ink · red
+   ============================================================ */
+:root{
+  --paper:#F4EFE3;
+  --paper-2:#FBF8F0;
+  --paper-3:#EDE5D4;
+  --ink:#111112;
+  --ink-2:#1B1C1E;
+  --red:#E82E28;
+  --red-dark:#C3221D;
+  --muted:#706B61;
+  --line:#D8CFBC;
+  --white:#FFFDF8;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:"Noto Serif SC","Songti SC","SimSun",serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --shadow:0 24px 70px rgba(26,22,16,.15);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+::selection{background:var(--red);color:#fff}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+img{display:block;max-width:100%}
+p,h1,h2,h3,h4,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+.skip{
+  position:fixed;left:16px;top:-80px;z-index:9999;
+  background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:8px;
+  transition:top .2s;
+}
+.skip:focus{top:16px}
+.grain{
+  position:fixed;inset:0;z-index:9998;pointer-events:none;opacity:.16;
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.34'/%3E%3C/svg%3E");
+}
+.wrap{width:min(1320px,calc(100% - 80px));margin-inline:auto}
+.mono{font-family:var(--mono)}
+
+/* ============================================================
+   header
+   ============================================================ */
+.site-header{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(244,239,227,.86);
+  border-bottom:1px solid transparent;
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  transition:border-color .3s,background .3s;
+}
+.site-header.scrolled{border-bottom-color:var(--line);background:rgba(244,239,227,.95)}
+.nav-shell{
+  width:min(1440px,calc(100% - 64px));margin-inline:auto;
+  height:74px;display:flex;align-items:center;gap:34px;
+}
+.brand{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;
+  box-shadow:0 4px 12px rgba(26,22,16,.14);
+  transform:rotate(-3deg);
+}
+.brand-word{
+  font-weight:900;font-size:24px;letter-spacing:-1.2px;line-height:1;
+}
+.brand-word b{color:var(--red);font-weight:900}
+.nav-links{display:flex;align-items:center;gap:30px;margin-left:auto}
+.nav-links a{
+  font-size:12px;letter-spacing:.10em;color:#4C4942;
+  position:relative;padding:6px 0;transition:color .2s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;
+  background:var(--red);transition:right .25s;
+}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{right:0}
+.header-cta{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:11px 16px 11px 18px;border-radius:999px;
+  background:var(--ink);color:var(--paper);
+  font-size:12px;font-weight:600;letter-spacing:.06em;
+  transition:background .2s,transform .2s;
+}
+.header-cta span{
+  width:20px;height:20px;border-radius:50%;
+  display:grid;place-items:center;background:var(--red);
+  font-size:10px;line-height:1;
+}
+.header-cta:hover{background:var(--red);transform:translateY(-1px)}
+@media(max-width:980px){.nav-links{display:none}}
+@media(max-width:640px){
+  .nav-shell{width:calc(100% - 36px);height:64px;gap:12px}
+  .brand-mark{width:32px;height:32px;border-radius:9px}
+  .brand-word{font-size:20px}
+  .header-cta{padding:9px 11px 9px 13px;font-size:11px;margin-left:auto}
+  .header-cta span{width:18px;height:18px}
+}
+
+/* ============================================================
+   hero
+   ============================================================ */
+.hero{
+  position:relative;
+  width:min(1440px,calc(100% - 80px));margin-inline:auto;
+  padding:78px 0 64px;
+  display:grid;grid-template-columns:minmax(0,1.04fr) minmax(420px,.96fr);
+  gap:68px;align-items:center;
+}
+.hero-copy{position:relative;z-index:2}
+.eyebrow{
+  display:flex;align-items:center;gap:10px;
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:#5F5B52;margin-bottom:30px;
+}
+.eyebrow .pulse{
+  width:7px;height:7px;border-radius:50%;background:var(--red);
+  box-shadow:0 0 0 5px rgba(232,46,40,.12);
+  animation:pulse 2.4s infinite;
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(232,46,40,.10)}50%{box-shadow:0 0 0 8px rgba(232,46,40,.02)}}
+.hero h1{
+  font-size:clamp(46px,5.6vw,82px);
+  line-height:.98;
+  letter-spacing:-.055em;
+  font-weight:900;
+}
+.hero h1 .accent{
+  color:var(--red);display:inline-block;position:relative;
+  font-family:var(--serif);font-weight:900;
+}
+.hero h1 .accent::after{
+  content:"";position:absolute;left:-2%;right:-4%;bottom:2px;height:11px;
+  background:var(--red);opacity:.16;border-radius:50%;
+  transform:rotate(-1.2deg);
+}
+.hero-copy p.lead{
+  max-width:530px;margin-top:30px;
+  font-size:15px;line-height:1.95;color:#4D4941;
+  font-weight:400;
+}
+.hero-actions{display:flex;align-items:center;gap:14px;margin-top:38px;flex-wrap:wrap}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:16px;
+  height:56px;padding:0 8px 0 24px;border-radius:999px;
+  background:var(--ink);color:var(--paper);
+  font-size:14px;font-weight:600;
+  transition:background .2s,transform .2s,box-shadow .2s;
+}
+.btn-primary .round{
+  width:40px;height:40px;border-radius:50%;
+  display:grid;place-items:center;background:var(--red);
+  transition:transform .2s,background .2s;
+}
+.btn-primary .round svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:1.8}
+.btn-primary span.size{font-family:var(--mono);font-size:10px;color:#BDB6A8;letter-spacing:.06em;margin-right:4px}
+.btn-primary:hover{background:var(--red);transform:translateY(-2px);box-shadow:0 14px 28px rgba(232,46,40,.2)}
+.btn-primary:hover .round{background:var(--ink);transform:rotate(45deg)}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:8px;
+  height:56px;padding:0 18px;border-bottom:1px solid var(--ink);
+  font-size:12px;font-weight:600;letter-spacing:.04em;
+  transition:color .2s,border-color .2s;
+}
+.btn-ghost svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7;transition:transform .2s}
+.btn-ghost:hover{color:var(--red);border-color:var(--red)}
+.btn-ghost:hover svg{transform:translate(2px,2px)}
+.hero-meta{
+  display:flex;align-items:center;gap:18px;margin-top:26px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:#79736A;
+  flex-wrap:wrap;
+}
+.hero-meta span{display:flex;align-items:center;gap:7px}
+.hero-meta i{width:4px;height:4px;border-radius:50%;background:var(--line)}
+
+.hero-art{position:relative;min-height:480px;display:flex;align-items:center;justify-content:center}
+.art-stage{position:relative;width:min(100%,650px);padding:18px 12px 26px}
+.art-stage::before{
+  content:"";position:absolute;width:360px;height:360px;border-radius:50%;
+  right:-34px;top:6px;background:var(--red);opacity:.08;z-index:-1;
+}
+.art-stage::after{
+  content:"";position:absolute;width:76px;height:1px;background:var(--ink);
+  left:0;top:58%;transform:rotate(90deg);opacity:.45;
+}
+.art-label{
+  font-family:var(--mono);font-size:9px;letter-spacing:.18em;
+  color:#686259;margin:0 0 14px 8px;display:flex;justify-content:space-between;
+}
+.art-label span:last-child{color:var(--red)}
+.art-card{
+  position:relative;background:var(--white);
+  padding:13px 13px 15px;
+  box-shadow:0 26px 70px rgba(27,22,14,.18),0 3px 0 rgba(17,17,18,.04);
+  transform:rotate(-1.5deg);
+  transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;
+}
+.art-card:hover{transform:rotate(-.4deg) translateY(-4px);box-shadow:0 34px 86px rgba(27,22,14,.22)}
+.art-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--paper)}
+.tape{
+  position:absolute;width:108px;height:27px;background:#E8D8B8;
+  opacity:.85;box-shadow:0 2px 4px rgba(0,0,0,.08);
+  clip-path:polygon(2% 0,100% 4%,98% 100%,0 94%);
+}
+.tape-a{top:-12px;left:22%;transform:rotate(-3deg)}
+.tape-b{bottom:-10px;right:17%;transform:rotate(2deg);width:88px}
+.stamp{
+  position:absolute;left:-12px;bottom:-20px;
+  width:112px;height:112px;border:2px solid var(--red);border-radius:50%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  color:var(--red);transform:rotate(-13deg);
+  background:rgba(244,239,227,.82);backdrop-filter:blur(3px);
+  box-shadow:0 12px 24px rgba(232,46,40,.12);
+}
+.stamp::before,.stamp::after{
+  content:"";position:absolute;border:1px solid var(--red);border-radius:50%;inset:7px;opacity:.45;
+}
+.stamp::after{inset:14px;opacity:.2}
+.stamp b{font-size:31px;line-height:1;letter-spacing:-1.8px;font-family:var(--mono)}
+.stamp small{font-family:var(--mono);font-size:7.5px;letter-spacing:.16em;margin-top:5px}
+.art-foot{
+  display:flex;justify-content:space-between;gap:10px;
+  padding:16px 7px 0;font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;color:#746E64;
+}
+.art-foot span:last-child{color:var(--red)}
+@media(max-width:1120px){
+  .hero{grid-template-columns:1fr;gap:46px;padding-top:62px}
+  .hero-copy p.lead{max-width:640px}
+  .hero-art{min-height:0;margin-top:8px}
+  .art-stage{width:min(100%,680px)}
+}
+@media(max-width:640px){
+  .hero{width:calc(100% - 40px);padding:48px 0 42px;gap:36px}
+  .eyebrow{font-size:9px;margin-bottom:22px}
+  .hero h1{font-size:clamp(43px,12.8vw,64px);letter-spacing:-.06em}
+  .hero-copy p.lead{font-size:13.5px;line-height:1.85;margin-top:22px}
+  .hero-actions{gap:10px;margin-top:28px}
+  .btn-primary{height:52px;padding-left:20px;gap:12px;font-size:12.5px}
+  .btn-primary .round{width:36px;height:36px}
+  .btn-ghost{height:52px;padding:0 10px;font-size:11px}
+  .hero-meta{gap:11px;font-size:9px;margin-top:20px}
+  .stamp{width:88px;height:88px;left:-4px;bottom:-14px}
+  .stamp b{font-size:25px}
+  .stamp small{font-size:6px}
+  .art-card{padding:9px 9px 11px}
+  .art-label{font-size:8px}
+}
+
+/* ============================================================
+   ticker
+   ============================================================ */
+.ticker{
+  overflow:hidden;background:var(--ink);color:var(--paper);
+  border-block:1px solid var(--ink);padding:13px 0;
+}
+.ticker-track{display:flex;width:max-content;animation:marquee 34s linear infinite}
+.ticker-group{
+  display:flex;align-items:center;gap:26px;padding-right:26px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.16em;
+  white-space:nowrap;
+}
+.ticker-group .dot{width:5px;height:5px;border-radius:50%;background:var(--red);flex:0 0 auto}
+.ticker-group .slash{color:#8C8578}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+
+/* ============================================================
+   section heads
+   ============================================================ */
+.section-label{
+  display:flex;align-items:center;gap:10px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--red);
+}
+.section-label::after{content:"";width:44px;height:1px;background:var(--red);opacity:.55}
+.section-title{
+  font-size:clamp(38px,5vw,64px);line-height:1.05;
+  letter-spacing:-.045em;font-weight:900;margin-top:22px;
+}
+.section-side{max-width:340px;font-size:13px;line-height:1.9;color:#625D53}
+
+/* ============================================================
+   downloads
+   ============================================================ */
+.downloads{padding:104px 0 110px}
+.dl-head{
+  display:grid;grid-template-columns:1fr 340px;gap:50px;align-items:end;
+  margin-bottom:48px;
+}
+.dl-head .section-side{padding-bottom:7px}
+.dl-side{display:flex;flex-direction:column;align-items:flex-end;gap:14px;padding-bottom:7px}
+.dl-count{
+  min-width:220px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+  padding-bottom:8px;border-bottom:1px solid var(--line);
+}
+.dl-count-label{font-family:var(--mono);font-size:9px;letter-spacing:.16em;color:#79736A;padding-bottom:3px}
+.dl-count strong{
+  font-family:var(--mono);font-size:34px;line-height:.9;font-weight:700;
+  letter-spacing:-.05em;color:var(--red);font-variant-numeric:tabular-nums;
+}
+.dl-count-note{font-family:var(--mono);font-size:8.5px;letter-spacing:.04em;color:#79736A;text-align:right}
+.dl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.dl-card{
+  --fg:var(--ink);
+  --sub:#666158;
+  --card-line:var(--line);
+  position:relative;overflow:hidden;
+  background:var(--paper-2);color:var(--fg);
+  border:1px solid var(--card-line);border-radius:17px;
+  padding:28px 26px 24px;
+  min-height:520px;display:flex;flex-direction:column;  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.dl-card:hover{transform:translateY(-6px);box-shadow:0 24px 55px rgba(28,23,16,.13)}
+.dl-card.dark{
+  --fg:var(--paper);
+  --sub:#ACA59A;
+  --card-line:var(--ink);
+  background:var(--ink);
+  border-color:var(--ink);
+}
+.dl-card.dark::after{
+  content:"2";position:absolute;right:12px;bottom:-46px;
+  font-size:190px;font-weight:900;line-height:1;letter-spacing:-14px;
+  color:rgba(232,46,40,.13);pointer-events:none;
+}
+.dl-card.win7{background:var(--paper-3)}
+.dl-card.win7::after{
+  content:"32";position:absolute;right:16px;bottom:-14px;
+  font-family:var(--mono);font-size:60px;letter-spacing:-5px;
+  color:rgba(17,17,18,.08);pointer-events:none;
+}
+.dl-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.dl-badge{
+  display:inline-flex;align-items:center;gap:7px;
+  height:25px;padding:0 10px;border-radius:999px;
+  font-family:var(--mono);font-size:9px;letter-spacing:.08em;
+  background:rgba(17,17,18,.06);color:var(--sub);
+}
+.dl-card.dark .dl-badge{background:rgba(244,239,227,.1);color:#C7C0B3}
+.dl-card .dl-badge.hot{background:var(--red);color:#fff}
+.dl-index{font-family:var(--mono);font-size:10px;color:#948C7E}
+.dl-title{
+  position:relative;z-index:1;
+  font-size:34px;line-height:1;letter-spacing:-.04em;font-weight:900;
+  margin-top:30px;
+}
+.dl-subtitle{
+  position:relative;z-index:1;
+  font-family:var(--mono);font-size:9px;letter-spacing:.15em;
+  color:var(--sub);margin-top:8px;text-transform:uppercase;
+}
+.dl-desc{
+  position:relative;z-index:1;
+  margin-top:22px;font-size:13px;line-height:1.85;color:var(--sub);
+  min-height:72px;
+}
+.specs{
+  position:relative;z-index:1;
+  margin-top:18px;border-top:1px solid var(--card-line);
+}
+.specs li{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:9px 0;border-bottom:1px solid var(--card-line);
+  font-size:10.5px;
+}
+.specs li span:first-child{font-family:var(--mono);color:var(--sub);letter-spacing:.05em}
+.specs li span:last-child{font-weight:600;text-align:right}
+.hash-row{
+  position:relative;z-index:1;
+  margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;
+}
+.hash-text{
+  font-family:var(--mono);font-size:9px;letter-spacing:.03em;color:var(--sub);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.copy-hash{
+  flex:0 0 auto;width:24px;height:24px;border:1px solid var(--card-line);
+  border-radius:6px;background:transparent;color:var(--sub);cursor:pointer;
+  display:grid;place-items:center;transition:background .2s,color .2s,border-color .2s;
+}
+.copy-hash svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.6}
+.copy-hash:hover{background:var(--fg);color:var(--paper);border-color:var(--fg)}
+.dl-btn{
+  position:relative;z-index:1;
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;
+  height:54px;padding:0 18px;border-radius:10px;
+  background:var(--red);color:#fff;
+  font-size:12px;font-weight:700;letter-spacing:.02em;
+  transition:background .2s,transform .2s;
+}
+.dl-btn small{font-family:var(--mono);font-size:9px;font-weight:400;opacity:.78}
+.dl-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;transition:transform .2s}
+.dl-btn:hover{background:var(--red-dark);transform:translateY(-1px)}
+.dl-btn:hover svg{transform:translateY(2px)}
+.dl-card.dark .dl-btn:hover{background:#F04B44}
+.dl-card.win7 .dl-btn{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.dl-card.win7 .dl-btn:hover{background:var(--ink);color:var(--paper)}
+.card-note{
+  position:relative;z-index:1;
+  margin-top:12px;font-size:9px;line-height:1.6;color:var(--sub);font-family:var(--mono)
+}
+.dl-footnote{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:24px;
+  margin-top:24px;padding-top:18px;border-top:1px solid var(--line);
+  font-size:10.5px;line-height:1.7;color:#736E64;
+}
+.dl-footnote strong{color:var(--ink)}
+@media(max-width:1120px){
+  .dl-head{grid-template-columns:1fr;gap:18px}
+  .dl-card{min-height:500px}
+  .dl-side{align-items:flex-start}
+  .dl-count-note{text-align:left}
+}
+@media(max-width:760px){
+  .downloads{padding:76px 0 82px}
+  .dl-grid{grid-template-columns:1fr}
+  .dl-card{min-height:0}
+  .dl-desc{min-height:0}
+  .dl-btn{margin-top:28px}
+  .dl-footnote{flex-direction:column;gap:8px}
+  .dl-count{width:100%;min-width:0}
+}
+
+/* ============================================================
+   features
+   ============================================================ */
+.features{
+  background:var(--paper-2);border-block:1px solid var(--line);
+  padding:104px 0 112px;
+}
+.feature-shell{display:grid;grid-template-columns:.78fr 1.22fr;gap:84px;align-items:start}
+.feature-aside{position:sticky;top:112px}
+.feature-aside .section-title{font-size:clamp(38px,4.6vw,58px)}
+.feature-aside p{margin-top:24px;max-width:330px;font-size:13px;line-height:1.9;color:#625D53}
+.feature-aside .vertical{
+  display:inline-flex;align-items:center;gap:10px;margin-top:40px;
+  font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--red);
+  writing-mode:vertical-rl;
+}
+.feature-list{border-top:1px solid var(--line)}
+.feature-item{
+  display:grid;grid-template-columns:48px 1fr;gap:22px;
+  padding:27px 0 28px;border-bottom:1px solid var(--line);
+  transition:background .25s,padding-left .25s;
+}
+.feature-item:hover{background:rgba(232,46,40,.035);padding-left:12px}
+.feature-num{
+  font-family:var(--mono);font-size:10px;color:var(--red);padding-top:6px;
+}
+.feature-item h3{
+  font-size:20px;letter-spacing:-.04em;font-weight:800;line-height:1.2;
+}
+.feature-item p{margin-top:9px;font-size:12.5px;line-height:1.8;color:#625D53;max-width:620px}
+.feature-tag{
+  display:inline-block;margin-top:12px;font-family:var(--mono);font-size:8.5px;
+  letter-spacing:.1em;color:#928A7C;text-transform:uppercase;
+}
+@media(max-width:980px){
+  .feature-shell{grid-template-columns:1fr;gap:38px}
+  .feature-aside{position:static}
+  .feature-aside p{max-width:620px}
+  .feature-aside .vertical{display:none}
+}
+@media(max-width:640px){
+  .features{padding:76px 0 82px}
+  .feature-item{grid-template-columns:32px 1fr;gap:12px;padding:22px 0}
+  .feature-item h3{font-size:17px}
+  .feature-item p{font-size:12px}
+}
+
+/* ============================================================
+   release
+   ============================================================ */
+.release{padding:106px 0 112px}
+.release-shell{
+  position:relative;overflow:hidden;
+  background:var(--ink);color:var(--paper);
+  border-radius:25px;padding:52px;
+  display:grid;grid-template-columns:330px 1fr;gap:58px;
+}
+.release-shell::before{
+  content:"02";position:absolute;right:-12px;bottom:-70px;
+  font-size:250px;line-height:1;font-weight:900;letter-spacing:-24px;
+  color:rgba(244,239,227,.05);pointer-events:none;
+}
+.release-left{position:relative;z-index:1;border-right:1px solid rgba(244,239,227,.16);padding-right:40px}
+.release-left .section-label{color:#F06A63}
+.release-left .section-label::after{background:#F06A63}
+.version{
+  margin-top:26px;font-family:var(--mono);
+  font-size:clamp(54px,7vw,84px);line-height:1;letter-spacing:-.06em;
+  font-weight:700;color:var(--red);
+}
+.version small{font-size:14px;color:#8C8578;letter-spacing:0;margin-left:8px}
+.release-date{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:#9A9387;margin-top:14px}
+.release-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:28px}
+.release-tags span{
+  font-family:var(--mono);font-size:8.5px;letter-spacing:.06em;
+  border:1px solid rgba(244,239,227,.2);border-radius:999px;
+  padding:6px 9px;color:#BFB8AA;
+}
+.release-right{position:relative;z-index:1}
+.release-right h2{
+  font-size:30px;line-height:1.2;letter-spacing:-.04em;
+  font-weight:800;margin-bottom:22px;
+}
+.release-list li{
+  display:grid;grid-template-columns:30px 1fr;gap:14px;
+  padding:16px 0;border-top:1px solid rgba(244,239,227,.14);
+}
+.release-list li b{
+  font-family:var(--mono);font-size:9px;color:var(--red);padding-top:4px;
+}
+.release-list li h3{font-size:13.5px;font-weight:700;letter-spacing:.01em}
+.release-list li p{font-size:11.5px;line-height:1.7;color:#A9A295;margin-top:6px}
+@media(max-width:900px){
+  .release-shell{grid-template-columns:1fr;gap:34px;padding:36px}
+  .release-left{border-right:0;border-bottom:1px solid rgba(244,239,227,.16);padding:0 0 30px}
+  .release-right h2{font-size:25px}
+}
+@media(max-width:640px){
+  .release{padding:74px 0 80px}
+  .release-shell{padding:25px;border-radius:18px}
+  .version{font-size:56px}
+}
+
+/* ============================================================
+   faq
+   ============================================================ */
+.faq{padding:0 0 116px}
+.faq-shell{max-width:1000px;margin-inline:auto}
+.faq-head{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:end;margin-bottom:34px}
+.faq-list{border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+  padding:23px 0;font-size:16px;font-weight:700;letter-spacing:-.02em;
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-plus{
+  flex:0 0 auto;width:28px;height:28px;border:1px solid var(--line);border-radius:50%;
+  display:grid;place-items:center;font-size:13px;font-weight:400;
+  transition:transform .3s,background .3s,color .3s,border-color .3s;
+}
+.faq-list details[open] .faq-plus{transform:rotate(45deg);background:var(--red);color:#fff;border-color:var(--red)}
+.faq-list details p{
+  max-width:760px;padding:0 0 24px;font-size:12.5px;line-height:1.9;color:#625D53;
+}
+.faq-list details p strong{color:var(--ink)}
+@media(max-width:760px){
+  .faq{padding-bottom:82px}
+  .faq-head{grid-template-columns:1fr;gap:16px}
+  .faq-list summary{font-size:14px;padding:20px 0}
+}
+
+/* ============================================================
+   footer
+   ============================================================ */
+.site-footer{
+  background:var(--ink);color:var(--paper);
+  padding:58px 0 24px;position:relative;overflow:hidden;
+}
+.footer-word{
+  font-size:clamp(96px,17vw,230px);line-height:.8;letter-spacing:-.08em;
+  font-weight:900;color:transparent;-webkit-text-stroke:1px rgba(244,239,227,.16);
+  margin:0 0 44px;pointer-events:none;user-select:none;
+}
+.footer-top{display:flex;justify-content:space-between;gap:60px;align-items:flex-start;position:relative;z-index:1}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand img{width:40px;height:40px;border-radius:10px}
+.footer-brand b{font-size:23px;letter-spacing:-1px}
+.footer-brand b em{color:var(--red);font-style:normal}
+.footer-brand p{margin-top:16px;max-width:360px;font-size:11px;line-height:1.8;color:#928B7E}
+.footer-cols{display:flex;gap:70px}
+.footer-col h4{font-family:var(--mono);font-size:9px;letter-spacing:.16em;color:#837C6F;margin:0 0 14px}
+.footer-col a{display:block;font-size:11px;color:#C4BDAD;padding:4px 0;transition:color .2s}
+.footer-col a:hover{color:var(--red)}
+.footer-bottom{
+  margin-top:52px;padding-top:18px;border-top:1px solid rgba(244,239,227,.13);
+  display:flex;justify-content:space-between;gap:24px;
+  font-family:var(--mono);font-size:8px;line-height:1.8;letter-spacing:.04em;color:#7E776B;
+}
+@media(max-width:760px){
+  .footer-word{font-size:88px;margin-bottom:30px}
+  .footer-top{flex-direction:column;gap:34px}
+  .footer-cols{gap:48px}
+  .footer-bottom{flex-direction:column;gap:10px;margin-top:36px}
+}
+
+/* ============================================================
+   motion + toast
+   ============================================================ */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.25,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .pulse{animation:none}
+  .ticker-track{animation:none}
+  .art-card,.dl-card,.btn-primary{transition:none}
+}
+.toast{
+  position:fixed;left:50%;bottom:28px;z-index:10000;
+  transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:var(--paper);
+  font-family:var(--mono);font-size:10px;letter-spacing:.04em;
+  padding:10px 16px;border-radius:999px;border:1px solid rgba(244,239,227,.2);
+  box-shadow:0 12px 30px rgba(0,0,0,.2);
+  transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============================================================
+     header
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-shell">
+    <a class="brand" href="#top" aria-label="XCL2 首页">
+      <img class="brand-mark" src="assets/icon.png" alt="">
+      <span class="brand-word">XCL<b>2</b></span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#download">下载</a>
+      <a href="#features">特性</a>
+      <a href="#changelog">更新</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="header-cta" href="https://github.com/xcl2launcher/xcl2launcher.github.io/releases/download/v2.0.2/Xpanse%20Catalog%20Launcher2.exe" download="Xpanse Catalog Launcher2.exe">
+ 获取 XCL2<span>↓</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============================================================
+     hero
+     ============================================================ -->
+<section class="hero" id="top">
+  <div class="hero-copy reveal">
+    <div class="eyebrow"><span class="pulse"></span>Xpanse Catalog Launcher 2 / 2.0.2</div>
+    <h1>把 Minecraft<br><span class="accent">启动得</span>更顺手</h1>
+    <p class="lead">XCL2 是给 Minecraft Java 版做的轻量启动器<br>版本 资源 联机 皮肤和界面 收在一个干净的窗口里</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="https://github.com/xcl2launcher/xcl2launcher.github.io/releases/download/v2.0.2/Xpanse%20Catalog%20Launcher2.exe" download="Xpanse Catalog Launcher2.exe">
+        <span>下载 Windows 版<br><span class="size">165 MB 64 位</span></span>
+        <span class="round"><svg viewBox="0 0 24 24"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg></span>
+      </a>
+      <a class="btn-ghost" href="#download">选择其他版本<svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+    </div>
+    <div class="hero-meta">
+      <span>Windows 10 / 11</span><i></i>
+      <span>64 位</span><i></i>
+      <span>免费</span><i></i>
+      <span>作者 勛仔</span><i></i>
+      <span>安装包未签名 可核对 SHA-256</span>
+    </div>
+  </div>
+
+  <div class="hero-art reveal">
+    <div class="art-stage">
+      <div class="art-label"><span>HAND-DRAWN IDENTITY</span><span>勛仔 2026</span></div>
+      <div class="art-card">
+        <div class="tape tape-a"></div>
+        <img src="assets/cover.png" alt="XCL2 手绘封面 黑色 C 斜 L 与红色 2" width="1600" height="900">
+        <div class="tape tape-b"></div>
+      </div>
+      <div class="stamp" aria-hidden="true">
+        <b>2.0.2</b>
+        <small>CURRENT BUILD</small>
+      </div>
+      <div class="art-foot"><span>C + L + 2</span><span>PAPER / INK / RED</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ticker
+     ============================================================ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <div class="ticker-group">
+      <span>版本管理</span><span class="dot"></span>
+      <span>资源</span><span class="dot"></span>
+      <span>联机</span><span class="dot"></span>
+      <span>LITTLESKIN</span><span class="dot"></span>
+      <span>个性化</span><span class="dot"></span>
+      <span>反馈</span><span class="dot"></span>
+      <span class="slash">/</span>
+      <span>纸感手绘</span><span class="dot"></span>
+      <span>WIN7 32-BIT</span><span class="dot"></span>
+      <span class="slash">/</span>
+    </div>
+    <div class="ticker-group">
+      <span>版本管理</span><span class="dot"></span>
+      <span>资源</span><span class="dot"></span>
+      <span>联机</span><span class="dot"></span>
+      <span>LITTLESKIN</span><span class="dot"></span>
+      <span>个性化</span><span class="dot"></span>
+      <span>反馈</span><span class="dot"></span>
+      <span class="slash">/</span>
+      <span>纸感手绘</span><span class="dot"></span>
+      <span>WIN7 32-BIT</span><span class="dot"></span>
+      <span class="slash">/</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     downloads
+     ============================================================ -->
+<section class="downloads" id="download">
+  <div class="wrap">
+    <div class="dl-head reveal">
+      <div>
+        <div class="section-label">01 / Download</div>
+        <h2 class="section-title">选一个版本<br>直接开玩</h2>
+      </div>
+      <div class="dl-side">
+        <div class="dl-count" aria-live="polite">
+          <span class="dl-count-label">全站下载量</span>
+          <strong id="downloadCount">0</strong>
+        </div>
+        <p class="dl-count-note">每下载一次加一 全站累计</p>
+        <p class="section-side">两个包来自同一份 2.0.2 源码 区别只在运行时 下载后核对 SHA-256 再双击安装</p>
+      </div>
+    </div>
+
+    <div class="dl-grid">
+      <!-- public -->
+      <article class="dl-card dark reveal">
+        <div class="dl-top">
+          <span class="dl-badge hot">推荐给普通玩家</span>
+          <span class="dl-index">01</span>
+        </div>
+        <h3 class="dl-title">公开版</h3>
+        <div class="dl-subtitle">PUBLIC / x64</div>
+        <p class="dl-desc">干净的发行包 只有启动器本身 适合发给朋友 也适合日常使用</p>
+        <ul class="specs">
+          <li><span>系统</span><span>Windows 10 / 11</span></li>
+          <li><span>架构</span><span>64 位</span></li>
+          <li><span>大小</span><span>165 MB</span></li>
+        </ul>
+        <div class="hash-row">
+          <span class="hash-text">EAD6511FBD7EE85A 42F9CB</span>
+          <button class="copy-hash" type="button" data-hash="EAD6511FBD7EE85A6CDD69922B6D6C77C099F63B8FF4CA1662C24951A542F9CB" aria-label="复制公开版 SHA-256">
+            <svg viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16"/></svg>
+          </button>
+        </div>
+        <a class="dl-btn" href="https://github.com/xcl2launcher/xcl2launcher.github.io/releases/download/v2.0.2/Xpanse%20Catalog%20Launcher2.exe" download="Xpanse Catalog Launcher2.exe">
+          <span>下载公开版<small>165 MB</small></span>
+          <svg viewBox="0 0 24 24"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
+        </a>
+        <div class="card-note">安装到 %LOCALAPPDATA%\Programs\XCL</div>
+      </article>
+
+      <!-- win7 -->
+      <article class="dl-card win7 reveal">
+        <div class="dl-top">
+          <span class="dl-badge">Win7 32 位专用</span>
+          <span class="dl-index">02</span>
+        </div>
+        <h3 class="dl-title">Win7 版</h3>
+        <div class="dl-subtitle">LEGACY / x86</div>
+        <p class="dl-desc">用 32 位 Electron 22 运行时重打 给还留在 Win7 的电脑 只保留启动器本身</p>
+        <ul class="specs">
+          <li><span>系统</span><span>Windows 7</span></li>
+          <li><span>架构</span><span>32 位</span></li>
+          <li><span>大小</span><span>92 MB</span></li>
+        </ul>
+        <div class="hash-row">
+          <span class="hash-text">D07A8B95444664FA 30EA8</span>
+          <button class="copy-hash" type="button" data-hash="D07A8B95444664FA6B841FA2238C103E01593CE705DE8B6A293B9F960E230EA8" aria-label="复制 Win7 版 SHA-256">
+            <svg viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16"/></svg>
+          </button>
+        </div>
+        <a class="dl-btn" href="https://github.com/xcl2launcher/xcl2launcher.github.io/releases/download/v2.0.2/Xpanse%20Catalog%20Launcher2%20Win7%2032%E4%BD%8D.exe" download="Xpanse Catalog Launcher2 Win7 32位.exe">
+          <span>下载 Win7 版<small>92 MB</small></span>
+          <svg viewBox="0 0 24 24"><path d="M12 4v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg>
+        </a>
+        <div class="card-note">安装到 %LOCALAPPDATA%\Programs\XCL-Win7</div>
+      </article>
+    </div>
+
+    <div class="dl-footnote reveal">
+      <span><strong>安装包未签名</strong> Windows SmartScreen 可能提示 未知发布者 点 更多信息 再点 仍要运行</span>
+      <span>校验算法 <strong>SHA-256</strong> 两个安装包均来自 2.0.2 构建</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     features
+     ============================================================ -->
+<section class="features" id="features">
+  <div class="wrap feature-shell">
+    <aside class="feature-aside reveal">
+      <div class="section-label">02 / Why XCL2</div>
+      <h2 class="section-title">不是又一个<br>启动器</h2>
+      <p>它更像一张被收拾干净的桌面 常用的东西都在手边 不常用的不抢位置</p>
+      <div class="vertical">LESS UI MORE GAME ↓</div>
+    </aside>
+
+    <div class="feature-list">
+      <article class="feature-item reveal">
+        <div class="feature-num">01</div>
+        <div>
+          <h3>版本管理</h3>
+          <p>安装 切换 删除 每个版本有自己的世界和设置 不互相打架</p>
+          <span class="feature-tag">Version control</span>
+        </div>
+      </article>
+      <article class="feature-item reveal">
+        <div class="feature-num">02</div>
+        <div>
+          <h3>资源管理</h3>
+          <p>整合包 模组 资源包 从同一个入口进来 少翻几个文件夹</p>
+          <span class="feature-tag">Resources</span>
+        </div>
+      </article>
+      <article class="feature-item reveal">
+        <div class="feature-num">03</div>
+        <div>
+          <h3>联机</h3>
+          <p>正版服务器 局域网 朋友的房间 启动器里直接连</p>
+          <span class="feature-tag">Multiplayer</span>
+        </div>
+      </article>
+      <article class="feature-item reveal">
+        <div class="feature-num">04</div>
+        <div>
+          <h3>皮肤</h3>
+          <p>LittleSkin 皮肤库联动 换皮不用先换启动器</p>
+          <span class="feature-tag">LittleSkin</span>
+        </div>
+      </article>
+      <article class="feature-item reveal">
+        <div class="feature-num">05</div>
+        <div>
+          <h3>个性化</h3>
+          <p>纸感手绘品牌 主题 窗口材质 可以只改外观 也可以把界面改到顺手</p>
+          <span class="feature-tag">Personalization</span>
+        </div>
+      </article>
+      <article class="feature-item reveal">
+        <div class="feature-num">06</div>
+        <div>
+          <h3>反馈</h3>
+          <p>公开版和 Win7 版只保留提交入口 反馈收件箱不再随安装包分发</p>
+          <span class="feature-tag">Feedback</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     release
+     ============================================================ -->
+<section class="release" id="changelog">
+  <div class="wrap">
+    <div class="release-shell reveal">
+      <div class="release-left">
+        <div class="section-label">03 / Build</div>
+        <div class="version">2.0.2<small>stable</small></div>
+        <div class="release-date">2026.11.28 WINDOWS X64 / X86</div>
+        <div class="release-tags">
+          <span>HAND-DRAWN</span><span>NO BLACK BOOT</span><span>NEW ICON</span><span>NO INBOX</span>
+        </div>
+      </div>
+      <div class="release-right">
+        <h2>这一版 收干净了</h2>
+        <ol class="release-list">
+          <li><b>01</b><div><h3>手绘标识统一</h3><p>封面 应用图标 开机动画 标题栏标志全部换成手绘 C/L/红 2 只修毛刺 不重画</p></div></li>
+          <li><b>02</b><div><h3>开机动画去掉黑底</h3><p>启动遮罩改纸色底 GIF 优先播放 黑框不再出现</p></div></li>
+          <li><b>03</b><div><h3>任务栏图标修复</h3><p>exe 图标资源 asar 内的 icon.ico AppUserModelID 三处一起换掉 任务栏不再显示 LYX</p></div></li>
+          <li><b>04</b><div><h3>反馈入口</h3><p>公开版和 Win7 版只保留提交入口 作者版收件箱已移除 不再随安装包分发</p></div></li>
+          <li><b>05</b><div><h3>Win7 32 位包</h3><p>单独的 32 位运行时和安装目录 不和 64 位包互相覆盖</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     faq
+     ============================================================ -->
+<section class="faq" id="faq">
+  <div class="wrap faq-shell">
+    <div class="faq-head reveal">
+      <div>
+        <div class="section-label">04 / FAQ</div>
+        <h2 class="section-title">下载之前<br>先看这几条</h2>
+      </div>
+      <p class="section-side">还有问题 可以在启动器设置的反馈入口发</p>
+    </div>
+
+    <div class="faq-list reveal">
+      <details>
+        <summary>公开版和 Win7 版怎么选<span class="faq-plus">+</span></summary>
+        <p>Windows 10 / 11 的 64 位电脑用 <strong>公开版</strong> 只有还停留在 Win7 32 位的老电脑 才用 <strong>Win7 版</strong> 两个包功能一致</p>
+      </details>
+      <details>
+        <summary>为什么 Windows 会提示 未知发布者<span class="faq-plus">+</span></summary>
+        <p>安装包没有做代码签名 SmartScreen 会拦一下 点 更多信息 再点 仍要运行 只从这页下载 下载后可以用上面的 <strong>SHA-256</strong> 核对文件</p>
+      </details>
+      <details>
+        <summary>Win7 32 位版能玩吗<span class="faq-plus">+</span></summary>
+        <p>它用 32 位 Electron 22 运行时重打 面向 <strong>Win7 32 位系统</strong> 能不能进游戏还取决于 Java 显卡和整合包本身 新系统请直接用公开版</p>
+      </details>
+      <details>
+        <summary>两个版本会互相覆盖吗<span class="faq-plus">+</span></summary>
+        <p>不会 公开版安装到 <strong>Programs\XCL</strong> Win7 版到 <strong>Programs\XCL-Win7</strong></p>
+      </details>
+      <details>
+        <summary>反馈收件箱怎么没了<span class="faq-plus">+</span></summary>
+        <p>作者版已删除 不再随网站分发 公开版和 Win7 版只保留设置里的反馈提交入口</p>
+      </details>
+      <details>
+        <summary>下载后怎么安装<span class="faq-plus">+</span></summary>
+        <p>双击 exe 它会解压到 <strong>LocalAppData\Programs</strong> 下并自动启动 不需要管理员权限 第一次启动会播放手绘开机动画</p>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================================================
+     footer
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-word" aria-hidden="true">XCL2</div>
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/icon.png" alt="">
+          <b>XCL<em>2</em></b>
+        </div>
+        <p>Xpanse Catalog Launcher 2<br>作者 勛仔<br>给 Minecraft Java 版的一张干净桌面</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>DOWNLOAD</h4>
+          <a href="#download">公开版</a>
+          <a href="#download">Win7 32 位版</a>
+        </div>
+        <div class="footer-col">
+          <h4>READ</h4>
+          <a href="#features">特性</a>
+          <a href="#changelog">2.0.2 更新</a>
+          <a href="#faq">常见问题</a>
+        </div>
+        <div class="footer-col">
+          <h4>BUILD</h4>
+          <a href="#changelog">2.0.2 / 2026.11.28</a>
+          <a href="#download">SHA-256 校验</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>2026 勛仔 XCL2 XPANSE CATALOG LAUNCHER 2</span>
+      <span>第三方启动器 与 Mojang Studios Microsoft 没有关联 Minecraft 是 Mojang Studios 的商标</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">SHA-256 已复制</div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  const header = document.getElementById('siteHeader');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 12);
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 1800);
+  }
+
+  async function copyText(text){
+    try{
+      await navigator.clipboard.writeText(text);
+      return true;
+    }catch(e){
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try{ ok = document.execCommand('copy'); }catch(_){}
+      ta.remove();
+      return ok;
+    }
+  }
+
+  document.querySelectorAll('.copy-hash').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const ok = await copyText(btn.dataset.hash || '');
+      showToast(ok ? 'SHA-256 已复制到剪贴板' : '复制失败 请手动选择文本');
+      if(ok){
+        const old = btn.innerHTML;
+        btn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-10"/></svg>';
+        setTimeout(() => { btn.innerHTML = old; }, 1200);
+      }
+    });
+  });
+
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  }else{
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if(id.length > 1 && document.querySelector(id)){
+        e.preventDefault();
+        document.querySelector(id).scrollIntoView({behavior:'smooth', block:'start'});
+        history.replaceState(null, '', id);
+      }
+    });
+  });
+
+  const countEl = document.getElementById('downloadCount');
+  const counterBase = 'https://abacus.jasoncameron.dev';
+  const counterPath = '/xcl2-xpanse-catalog-launcher2/downloads-live';
+
+  function showCount(value){
+    if(!countEl || !Number.isFinite(Number(value))) return;
+    countEl.textContent = String(Number(value));
+  }
+
+  async function readCount(){
+    try{
+      const res = await fetch(counterBase + '/get' + counterPath, {cache:'no-store'});
+      if(res.status === 404){ showCount(0); return; }
+      if(!res.ok) throw new Error('counter read failed');
+      const data = await res.json();
+      showCount(data.value);
+    }catch(_){}
+  }
+
+  async function hitCount(){
+    try{
+      const res = await fetch(counterBase + '/hit' + counterPath, {cache:'no-store', keepalive:true});
+      if(!res.ok) throw new Error('counter hit failed');
+      const data = await res.json();
+      showCount(data.value);
+    }catch(_){}
+  }
+
+  readCount();
+  let lastHitAt = 0;
+  document.querySelectorAll('a[download]').forEach(a => {
+    a.addEventListener('click', () => {
+      const now = Date.now();
+      if(now - lastHitAt < 2000) return;
+      lastHitAt = now;
+      hitCount();
+    });
+  });
+})();
+</script>
+</body>
+</html>
+
+
+
+
